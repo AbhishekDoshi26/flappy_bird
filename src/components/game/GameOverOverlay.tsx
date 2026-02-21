@@ -23,7 +23,7 @@ export function GameOverOverlay({ score, highScore, onRestart }: GameOverOverlay
         <CardContent className="p-8 text-center space-y-6">
           <div className="space-y-1">
             <p className="text-muted-foreground text-xs uppercase font-bold tracking-widest">Current Score</p>
-            <p className="text-5xl font-black text-primary drop-shadow-md">{score}</p>
+            <p className="text-5xl font-black text-secondary drop-shadow-md">{score}</p>
           </div>
           
           <div className="pt-4 border-t">
