@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "sky-background",
+      "description": "Clear blue sky with soft clouds",
+      "imageUrl": "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxza3klMjBjbG91ZHN8ZW58MHx8fHwxNzcxNjAwNzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sky clouds"
+    }
+  ]
 }

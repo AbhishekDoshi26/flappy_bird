@@ -1,0 +1,9 @@
+export const GRAVITY = 0.6;
+export const JUMP_STRENGTH = -8;
+export const SPAWN_RATE = 1500; // ms
+export const OBSTACLE_SPEED = 5;
+export const PLAYER_SIZE = 40;
+export const OBSTACLE_WIDTH = 60;
+export const INITIAL_GAME_SPEED = 4;
+export const MAX_GAME_SPEED = 10;
+export const SPEED_INCREMENT = 0.05;
